@@ -1,0 +1,46 @@
+\# Menu-Driven Calculator (C++)
+
+
+
+A simple menu-driven calculator built using C++ as part of my learning journey.
+
+
+
+\## Features
+
+\- Continuous execution using loops
+
+\- Menu-based operation selection
+
+\- Addition, subtraction, multiplication, division
+
+\- Handles invalid input
+
+\- Safe exit option
+
+
+
+\## Concepts Used
+
+\- Loops
+
+\- Conditional statements
+
+\- Switch case
+
+
+
+\## How to Run
+
+g++ calculator.cpp -o calculator  
+
+./calculator
+
+
+
+\## Author
+
+Prachi Modi
+
+
+
