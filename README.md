@@ -14,7 +14,7 @@ A simple menu-driven calculator built using C++ as part of my learning journey.
 
 \- Addition, subtraction, multiplication, division
 
-\- Handles invalid input
+\- Handles invalid input using own logic
 
 \- Safe exit option
 
@@ -40,7 +40,7 @@ g++ calculator.cpp -o calculator
 
 \## Author
 
-Prachi Modi
+- Prachi Modi
 
 
 
