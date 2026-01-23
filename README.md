@@ -1,4 +1,4 @@
-\# Menu-Driven Calculator (C++)
+\# Menu-Driven Calculator (C++ and OOP courset) 
 
 
 
